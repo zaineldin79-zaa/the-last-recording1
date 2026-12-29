@@ -1,0 +1,6 @@
+{
+  "name": "The Last Recording",
+  "description": "A first-person 3D psychological horror game set in a quiet winter bedroom centered on a mysterious cassette tape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
